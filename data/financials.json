@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T06:26:52+00:00",
+  "generated_at": "2026-12-01T16:27:09+00:00",
   "data_status": "ok",
   "message": "",
   "currency_unit": "KRW",
@@ -697,6 +697,32 @@
       "current_ratio": 378.82,
       "roe": -6.63,
       "report_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003340"
+    },
+    {
+      "revenue": -38446293000.0,
+      "operating_income": 2967462000.0,
+      "net_income": 4425046000.0,
+      "assets": 1731507213000.0,
+      "liabilities": 277400678000.0,
+      "equity": 1454106535000.0,
+      "current_assets": 820921891000.0,
+      "current_liabilities": 228604491000.0,
+      "operating_cash_flow": -56836592000.0,
+      "year": 2026,
+      "period": "2026 Q3",
+      "report_no": "20261113001132",
+      "report_code": "11014",
+      "report_name": "3분기",
+      "fs_div": "CFS",
+      "period_type": "quarterly",
+      "quarter": 3,
+      "annualization": 4,
+      "operating_margin": -7.72,
+      "net_margin": -11.51,
+      "debt_ratio": 19.08,
+      "current_ratio": 359.1,
+      "roe": 1.22,
+      "report_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001132"
     }
   ],
   "peers": [
